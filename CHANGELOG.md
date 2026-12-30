@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.4.1] - 2026-12-30
 - Tested and version bump for Zotero 11
 - Fixed grey fallback colour in light mode (#19)
 - SJR rankings can now be turned off in settings (#20)
