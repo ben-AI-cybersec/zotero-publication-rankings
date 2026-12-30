@@ -9,16 +9,15 @@
 <groupbox xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"
           xmlns:html="http://www.w3.org/1999/xhtml">
     <label><html:h2>Ranking Databases</html:h2></label>
-    <description style="margin-bottom: 10px;">Select which ranking databases to use for matching publications. SJR is always enabled as the primary journal ranking source.</description>
+    <description style="margin-bottom: 10px;">Select which ranking databases to use for matching publications.</description>
     
     <vbox style="margin-left: 20px;">
         <!-- SJR -->
         <checkbox id="publication-rankings-enableSJR"
-                  label="✓ SCImago Journal Rankings (SJR)"
-                  checked="true"
-                  disabled="true" />
-        <description style="margin-left: 25px; margin-bottom: 10px; color: gray;">
-            Primary journal ranking database with quartile classifications (Q1-Q4). Always enabled.
+                  label="SCImago Journal Rankings (SJR)"
+                  preference="extensions.publication-rankings.enableSJR" />
+        <description style="margin-left: 25px; margin-bottom: 10px;">
+            Primary journal ranking database with quartile classifications (Q1-Q4).
         </description>
         <html:div style="margin-left: 25px; margin-bottom: 10px;">
             <label value="Source:" />

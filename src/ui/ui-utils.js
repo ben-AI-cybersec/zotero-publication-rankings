@@ -105,10 +105,10 @@ var UIUtils = {
 					return '#D32F2F'; // Red (lowest)
 				};
 				break;
-			default:
-				// Default for other rankings (TBR, Unranked, etc.)
-				return '#757575'; // Gray
 		}
+
+		// Anything unmatched (SJR "-", TBR, Unranked, etc.)
+		return '#757575'; // Gray
 	},
 
 	/**

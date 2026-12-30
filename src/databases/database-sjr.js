@@ -88,11 +88,11 @@ var SJRDatabase = {
 };
 
 // Register SJR database with the registry
-// Always enabled (prefKey = null), highest priority (0)
+// Optional (prefKey = 'enableSJR'), highest priority (0)
 DatabaseRegistry.register({
 	id: 'sjr',
 	name: 'SCImago Journal Rankings',
-	prefKey: null,  // Always enabled
+	prefKey: 'enableSJR',  // Can be disabled in preferences
 	priority: 0,    // Checked first
 	matcher: function(title, debugLog, context) {
 		return SJRDatabase.match(title, debugLog, context);

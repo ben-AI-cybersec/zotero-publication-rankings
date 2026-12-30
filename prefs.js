@@ -11,6 +11,9 @@
 // Enable automatic ranking updates when items are added/modified
 pref("extensions.publication-rankings.autoUpdate", true);
 
+// Show SJR journal rankings
+pref("extensions.publication-rankings.enableSJR", true);
+
 // Enable CORE conference rankings database
 pref("extensions.publication-rankings.enableCORE", true);
 

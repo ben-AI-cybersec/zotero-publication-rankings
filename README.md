@@ -109,7 +109,7 @@ The sort order follows: A* > Q1/A > Q2/B > Q3/C > Q4 > National > Unranked
 Access via Edit → Preferences (Zotero → Settings on Mac), then select "Rankings":
 
 ### Ranking Databases
-- **SJR (SCImago Journal Rankings)**: Always enabled - 30,818+ journals
+- **SJR (SCImago Journal Rankings)**: Enabled by default, can be turned off - 30,818+ journals
 - **CORE (Computing Research & Education)**: Toggleable - 2,173+ conferences
 - **ABS Rankings**: Toggleable - 1,822 journals
 - **FT50 Rankings**: Toggleable - 50 journals
